@@ -1,0 +1,2 @@
+M2 = 20 hours
+19 hours because I was having issues with syntax between SQL and Java

@@ -1,0 +1,32 @@
+# Two users attempt to login to account during one session taking place
+# commands to execute:
+create user2 user2 100
+login user2 user2
+quit
+*
+# Sucessful Login
+Failed to create user
+Logged in as user2
+Goodbye
+|
+Created user user2
+Logged in as user2
+Goodbye
+*
+
+##################### Terminal #2: #####################
+
+create user2 user2 100
+login user2 user2
+quit
+*
+# Since same session one terminal will fail to create user2
+Created user user2
+Logged in as user2
+Goodbye
+|
+Failed to create user
+Logged in as user2
+Goodbye
+*
+

@@ -1,0 +1,47 @@
+# commands for user1 to execute:
+create user1 user1 10000
+login user1 user1
+search "Tampa FL" "Philadelphia PA" 1 21 1
+book 0
+quit
+*
+#
+# expected output from user1's commands:
+Created user user1
+Logged in as user1
+Itinerary 0: 1 flight(s), 135 minutes
+ID: 514733 Day: 21 Carrier: US Number: 469 Origin: Tampa FL Dest: Philadelphia PA Duration: 135 Capacity: 2 Price: 626
+Booked flight(s), reservation ID: 1
+Goodbye
+|
+Created user user1
+Logged in as user1
+Itinerary 0: 1 flight(s), 135 minutes
+ID: 514733 Day: 21 Carrier: US Number: 469 Origin: Tampa FL Dest: Philadelphia PA Duration: 135 Capacity: 2 Price: 626
+Booked flight(s), reservation ID: 2
+Goodbye
+*
+##################### Concurrently executed commands: #####################
+# user2's commands, executed concurrently with user1:
+create user2 user2 10000
+login user2 user2
+search "Tampa FL" "Philadelphia PA" 1 21 1
+book 0
+quit
+*
+#
+# expected output from user2's commands
+Created user user2
+Logged in as user2
+Itinerary 0: 1 flight(s), 135 minutes
+ID: 514733 Day: 21 Carrier: US Number: 469 Origin: Tampa FL Dest: Philadelphia PA Duration: 135 Capacity: 2 Price: 626
+Booked flight(s), reservation ID: 2
+Goodbye
+|
+Created user user2
+Logged in as user2
+Itinerary 0: 1 flight(s), 135 minutes
+ID: 514733 Day: 21 Carrier: US Number: 469 Origin: Tampa FL Dest: Philadelphia PA Duration: 135 Capacity: 2 Price: 626
+Booked flight(s), reservation ID: 1
+Goodbye
+*

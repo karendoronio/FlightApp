@@ -1,0 +1,13 @@
+# Verify we can't add duplicate usernames
+
+# commands to execute:
+create user2 user2 100
+create user2 user2 300
+quit
+*
+
+# expected output from those commands:
+Created user user2
+Failed to create user
+Goodbye
+*

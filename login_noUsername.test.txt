@@ -1,0 +1,15 @@
+# No username exists, user creates new account and logs in
+
+# commands to execute:
+login user3 user3 
+create user3 user3 100
+login user3 user3
+quit
+* 
+
+# expected output:
+Login failed
+Created user user3
+Logged in as user3
+Goodbye
+*

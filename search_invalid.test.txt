@@ -1,0 +1,11 @@
+# Verify that search can't execute bad data
+
+# commands to execute:
+search "Seattle WA" "Boston MA" 0 32 31
+quit
+*
+
+# expected output:
+Failed to search
+Goodbye
+*
